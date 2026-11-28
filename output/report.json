@@ -1,30 +1,30 @@
 {
-  "run_at": "2026-11-28 11:39:34",
-  "elapsed_sec": 121.0,
+  "run_at": "2026-11-29 01:53:05",
+  "elapsed_sec": 114.7,
   "live": {
-    "raw": 4856,
+    "raw": 4809,
     "after_filter": 3000,
-    "verified": 945,
-    "channels": 603,
-    "streams_out": 926,
+    "verified": 921,
+    "channels": 592,
+    "streams_out": 907,
     "sources_ok": 10,
     "sources_failed": [],
     "category_counts": {
       "CCTV": 25,
-      "卫视": 44,
-      "地方台": 98,
-      "港澳台": 21,
+      "卫视": 43,
+      "地方台": 94,
+      "港澳台": 20,
       "体育": 4,
-      "影视": 47,
+      "影视": 46,
       "少儿": 3,
       "纪录": 6,
-      "音乐": 2,
+      "音乐": 1,
       "财经": 7,
       "教育": 4,
       "国际": 5,
-      "其他": 337
+      "其他": 334
     },
-    "hit_rate": "945/3000"
+    "hit_rate": "921/3000"
   },
   "vod": {
     "sites_out": 150,
@@ -33,7 +33,7 @@
       "1": 13,
       "3": 136
     },
-    "spider": "https://raw.githubusercontent.com/qist/tvbox/master/jar/spider.jar;md5;519166f3489c55176b2ab7586c3e7384",
+    "spider": "https://raw.githubusercontent.com/qist/tvbox/master/jar/spider.jar;md5;62c4d3d61fb1b3c5d3ce8fad3a6d966c",
     "parses": 33,
     "flags": 0,
     "sources_ok": 6,

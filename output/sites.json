@@ -1,8 +1,8 @@
 {
   "name": "我的 TVBox 点播配置",
-  "version": "2026-11-28 11:39:34",
-  "update_time": "2026-11-28 11:39:34",
-  "spider": "https://raw.githubusercontent.com/qist/tvbox/master/jar/spider.jar;md5;519166f3489c55176b2ab7586c3e7384",
+  "version": "2026-11-29 01:53:05",
+  "update_time": "2026-11-29 01:53:05",
+  "spider": "https://raw.githubusercontent.com/qist/tvbox/master/jar/spider.jar;md5;62c4d3d61fb1b3c5d3ce8fad3a6d966c",
   "sites": [
     {
       "key": "电影天堂采集",
@@ -59,6 +59,16 @@
       "filterable": 1
     },
     {
+      "key": "天涯采集",
+      "name": "影视 • 天涯",
+      "type": 1,
+      "api": "http://tyyszy.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "playerType": 2
+    },
+    {
       "key": "百度",
       "name": "百度",
       "type": 1,
@@ -75,16 +85,6 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
-    },
-    {
-      "key": "天涯采集",
-      "name": "影视 • 天涯",
-      "type": 1,
-      "api": "http://tyyszy.com/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "playerType": 2
     },
     {
       "key": "U酷资源風",
