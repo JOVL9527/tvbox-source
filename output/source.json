@@ -1,7 +1,7 @@
 {
   "name": "我的 TVBox 配置源",
-  "version": "2026-11-29 01:53:05",
-  "update_time": "2026-11-29 01:53:05",
+  "version": "2026-11-29 10:45:14",
+  "update_time": "2026-11-29 10:45:14",
   "spider": "https://raw.githubusercontent.com/qist/tvbox/master/jar/spider.jar;md5;62c4d3d61fb1b3c5d3ce8fad3a6d966c",
   "sites": [
     {
@@ -50,15 +50,6 @@
       "filterable": 1
     },
     {
-      "key": "非凡",
-      "name": "影视 • 非凡[直连]",
-      "type": 1,
-      "api": "http://ffzy.tv/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
       "key": "天涯采集",
       "name": "影视 • 天涯",
       "type": 1,
@@ -87,10 +78,10 @@
       "filterable": 1
     },
     {
-      "key": "U酷资源風",
-      "name": "影视 • 尤酷[直连]",
+      "key": "非凡",
+      "name": "影视 • 非凡[直连]",
       "type": 1,
-      "api": "https://api.ukuapi.com/api.php/provide/vod/?ac=list",
+      "api": "http://ffzy.tv/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -104,6 +95,15 @@
       "quickSearch": 1,
       "filterable": 1,
       "playerType": 2
+    },
+    {
+      "key": "U酷资源風",
+      "name": "影视 • 尤酷[直连]",
+      "type": 1,
+      "api": "https://api.ukuapi.com/api.php/provide/vod/?ac=list",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
     },
     {
       "key": "暴風",
@@ -1641,8 +1641,8 @@
     "其他"
   ],
   "stats": {
-    "channels": 592,
-    "streams": 907,
+    "channels": 589,
+    "streams": 898,
     "sites": 150,
     "sources_ok": 10,
     "sources_failed": 0
