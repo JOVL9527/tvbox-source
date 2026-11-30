@@ -1,7 +1,7 @@
 {
   "name": "我的 TVBox 配置源",
-  "version": "2026-11-30 02:24:44",
-  "update_time": "2026-11-30 02:24:44",
+  "version": "2026-11-30 11:03:30",
+  "update_time": "2026-11-30 11:03:30",
   "spider": "https://raw.githubusercontent.com/qist/tvbox/master/jar/spider.jar;md5;62c4d3d61fb1b3c5d3ce8fad3a6d966c",
   "sites": [
     {
@@ -54,15 +54,6 @@
       "name": "影视 • 率率[直连]",
       "type": 1,
       "api": "https://suoniapi.com/api.php/provide/vod/?ac=list",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "非凡",
-      "name": "影视 • 非凡[直连]",
-      "type": 1,
-      "api": "http://ffzy.tv/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -1417,6 +1408,16 @@
       "searchable": 0,
       "quickSearch": 0,
       "filterable": 1
+    },
+    {
+      "key": "玩偶",
+      "name": "♨️玩偶智能┃4K弹幕",
+      "type": 3,
+      "api": "csp_WoGGGuard",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "{'Cloud-drive': 'TVBox/Cloud-drive.txt', 'from': '4k|auto', 'siteUrl': 'https://www.wogg.one/', 'danMu': '弹'}"
     }
   ],
   "lives": [
@@ -1641,8 +1642,8 @@
     "其他"
   ],
   "stats": {
-    "channels": 600,
-    "streams": 917,
+    "channels": 588,
+    "streams": 905,
     "sites": 150,
     "sources_ok": 10,
     "sources_failed": 0
