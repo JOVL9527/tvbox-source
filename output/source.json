@@ -1,8 +1,8 @@
 {
   "name": "我的 TVBox 配置源",
-  "version": "2026-12-05 11:13:49",
-  "update_time": "2026-12-05 11:13:49",
-  "spider": "https://raw.githubusercontent.com/qist/tvbox/master/jar/spider.jar;md5;251011b6457462fd9b709bbb6d143140",
+  "version": "2026-12-06 02:32:38",
+  "update_time": "2026-12-06 02:32:38",
+  "spider": "https://raw.githubusercontent.com/qist/tvbox/master/jar/spider.jar;md5;1e968489b9ec3fe32f68dcabf95581bb",
   "sites": [
     {
       "key": "电影天堂采集",
@@ -50,10 +50,10 @@
       "filterable": 1
     },
     {
-      "key": "非凡",
-      "name": "影视 • 非凡[直连]",
+      "key": "率率",
+      "name": "影视 • 率率[直连]",
       "type": 1,
-      "api": "http://ffzy.tv/api.php/provide/vod/",
+      "api": "https://suoniapi.com/api.php/provide/vod/?ac=list",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -76,15 +76,6 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
-    },
-    {
-      "key": "率率",
-      "name": "影视 • 率率[直连]",
-      "type": 1,
-      "api": "https://suoniapi.com/api.php/provide/vod/?ac=list",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
     },
     {
       "key": "U酷资源風",
@@ -346,7 +337,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "{'host': 'http://app2.dsx.ac/ndsx.php', 'version': '4.0.6', 'version_number': '4006', 'pk_id': 'com.qdsj.zxt.hzjc', 'build_time': '1790053427039', 'sign_md5': '56a4bb80bd67422e9c5b48f003d445c8', 'apk_length': '59954699', 'platform': '', 'platform_version': 'TP1A.220624.014', 'user_agent': 'Dart/3.11 (dart:io)', 'private_key': 'MIICdgIBADANBgkqhkiG9w0BAQEFAASCAmAwggJcAgEAAoGBAO9omsi+ys7fmBH3w1d0DfvRAQlj0wLB1BI3Xsb9WSiu4lEc1Me+XubnzTxaQPCBbnuZURerRrO981n9GhsQkDcWmtW+X1mpCllOWt8bbnWwKPsHqemRFxncDWE/d0nA9yrZn6nLVy/J7DJ3cVJlIs9bNLArqEiR8KVrAf1PNSLXAgMBAAECgYBGPn3z2q8s5cP7uaOSHFYiBZ/1PlniXDa6JY7ked9YJX/35qqz9LJps6evRpf5OTDOiRyXAkUbZedqBu5K9KArSGVyxp/Vym4b0siEVeM8qq9Gbf74lHPH+L+X/NmXemydwZHR1lU9PiLJVMsh8o6aAazkB8ijZcsNMyYZUSH36QJBAPvHq511Uz45lx5BtVSZClcUnqPRFSmNnRdjATikDzFTObemnGJU3eL/7VIPWtjEj9LvGP/WyX6gyo1zKc8BRtUCQQDza9oFnSmMHPkvrll/zMxcy3FeOTW0hctBhdIMbBmjJJyhlfTmBOvxwm8I91F05ydkSZ1yLuLhAjLxbjqs2fD7AkB/KOHQvW+UTqu22ULGfiCNyFkyrSc9/EqphBQa0ijmJX1R9nCm7Ou/eLgYKK8eKW/l/WGn3IeZT4XdGJu185QdAkBthqmivQRktuSoP5qlllCdsCxiaPtxLoI2CTBpxnoCngab7g0zMiO3s/Sh5CYSo69lwHnHVrFe7M5fM2nTPHzhAkEAiJETUvYFwCVKNGTYMzUg7v3QblqYXB+IhzcU37sHZOn6a46V5eJDadavIvuEmoxJHWTybi+1ZkN7LeUUg4ylCw=='}"
+      "ext": "https://raw.githubusercontent.com/qist/tvbox/master/{'host': 'http:/app2.dsx.ac/ndsx.php', 'version': '4.0.6', 'version_number': '4006', 'pk_id': 'com.qdsj.zxt.hzjc', 'build_time': '1790053427039', 'sign_md5': '56a4bb80bd67422e9c5b48f003d445c8', 'apk_length': '59954699', 'platform': '', 'platform_version': 'TP1A.220624.014', 'user_agent': 'Dart/3.11 (dart:io)'}"
     },
     {
       "key": "剧圈99",
@@ -376,7 +367,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "https://raw.githubusercontent.com/qist/tvbox/master/{'appName': '电影天堂', 'publicKey': 'MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCduNEnfxGaLuQRk5ABzXHhPV43zi00sCHjLo8BYc+Wi6xXm2b4v0i28Sq4WlNCKhseft9fz8kO/qLr6/022o1RcuOU7e4GFL3U9WnNODwRBYSYWd+K8nqpI/tAUDmZEBGRWqjrc7x6aMl3A+xpnWkLbPCLsuhbuuUE3tv09oeOpwIDAQAB', 'dataKey': 'D2KREWRIBVNAUJJYEDL4VFHOY2Q0PQ==', 'dataIv': 'OC1A06E197EF10CF3F6058CA7A803B5E', 'pkg': 'com.dytiantang.one', 'host': '', 'site': 'https:/dyttandroid04-1372779881.cos.ap-shanghai.myqcloud.com/app_dyttandroid.txt', 'version': '3.0.0.7', 'decrypt': '0'}"
+      "ext": "https://raw.githubusercontent.com/qist/tvbox/master/{'appName': '电影天堂', 'publicKey': 'MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCduNEnfxGaLuQRk5ABzXHhPV43zi00sCHjLo8BYc+Wi6xXm2b4v0i28Sq4WlNCKhseft9fz8kO/qLr6/022o1RcuOU7e4GFL3U9WnNODwRBYSYWd+K8nqpI/tAUDmZEBGRWqjrc7x6aMl3A+xpnWkLbPCLsuhbuuUE3tv09oeOpwIDAQAB', 'dataKey': 'D2KREWRIBVNAUJJYEDL4VFHOY2Q0PQ==', 'dataIv': 'OC1A06E197EF10CF3F6058CA7A803B5E', 'pkg': 'com.dytiantang.one', 'host': '', 'site': 'https:/dyttandroid04-1372779881.cos.ap-shanghai.myqcloud.com/app_dyttandroid.txt', 'version': '3.0.0.7', 'decrypt': '1'}"
     },
     {
       "key": "橘汁",
@@ -406,7 +397,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "https://raw.githubusercontent.com/qist/tvbox/master/{'appName': '小苹果', 'publicKey': 'MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCduNEnfxGaLuQRk5ABzXHhPV43zi00sCHjLo8BYc+Wi6xXm2b4v0i28Sq4WlNCKhseft9fz8kO/qLr6/022o1RcuOU7e4GFL3U9WnNODwRBYSYWd+K8nqpI/tAUDmZEBGRWqjrc7x6aMl3A+xpnWkLbPCLsuhbuuUE3tv09oeOpwIDAQAB', 'dataKey': 'S0VNDTJHOFHHCNMRAW5IV2TOS2PBPQ==', 'dataIv': 'OC1A06E197EF10CF3F6058CA7A803B5E', 'pkg': 'com.juechufsh.android.xpg1', 'host': '', 'site': 'https:/xpgandroid03-1372779881.cos.ap-beijing.myqcloud.com/app_xpg_android.txt', 'version': '1.0.0.3', 'decrypt': '0'}"
+      "ext": "https://raw.githubusercontent.com/qist/tvbox/master/{'appName': '小苹果', 'publicKey': 'MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCduNEnfxGaLuQRk5ABzXHhPV43zi00sCHjLo8BYc+Wi6xXm2b4v0i28Sq4WlNCKhseft9fz8kO/qLr6/022o1RcuOU7e4GFL3U9WnNODwRBYSYWd+K8nqpI/tAUDmZEBGRWqjrc7x6aMl3A+xpnWkLbPCLsuhbuuUE3tv09oeOpwIDAQAB', 'dataKey': 'S0VNDTJHOFHHCNMRAW5IV2TOS2PBPQ==', 'dataIv': 'OC1A06E197EF10CF3F6058CA7A803B5E', 'pkg': 'com.juechufsh.android.xpg1', 'host': '', 'site': 'https:/xpgandroid03-1372779881.cos.ap-beijing.myqcloud.com/app_xpg_android.txt', 'version': '1.0.0.3', 'decrypt': '1'}"
     },
     {
       "key": "蓝鹰",
@@ -417,16 +408,6 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": "https://raw.githubusercontent.com/qist/tvbox/master/{'url': 'http:/103.217.190.91:5566', 'dataKey': 'hagYExMdMkeWfemK', 'dataIv': 'hagYExMdMkeWfemK', 'init': 'initV122', 'ua': 'okhttp/3.10.0'}"
-    },
-    {
-      "key": "王子",
-      "name": "王子 • APP",
-      "type": 3,
-      "api": "csp_AppGet",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://raw.githubusercontent.com/qist/tvbox/master/{'url': 'https:/app.95112475.xyz', 'dataKey': '5a9w6x58dsq6z3a6', 'dataIv': '5a9w6x58dsq6z3a6'}"
     },
     {
       "key": "茉莉Get",
@@ -1418,6 +1399,25 @@
       "searchable": 0,
       "quickSearch": 1,
       "filterable": 0
+    },
+    {
+      "key": "闪雷",
+      "name": "闪雷 • MP4",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/qist/tvbox/master/lib/drpy2.min.js",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://raw.githubusercontent.com/qist/tvbox/master/js/678.js"
+    },
+    {
+      "key": "豆豆",
+      "name": "♨️网盘升级┃全速启动",
+      "type": 3,
+      "api": "csp_DouDouGuard",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 0
     }
   ],
   "lives": [
@@ -1642,8 +1642,8 @@
     "其他"
   ],
   "stats": {
-    "channels": 576,
-    "streams": 879,
+    "channels": 587,
+    "streams": 900,
     "sites": 150,
     "sources_ok": 10,
     "sources_failed": 0
