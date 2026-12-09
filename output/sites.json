@@ -1,8 +1,8 @@
 {
   "name": "我的 TVBox 点播配置",
-  "version": "2026-12-09 05:39:41",
-  "update_time": "2026-12-09 05:39:41",
-  "spider": "https://raw.githubusercontent.com/qist/tvbox/master/jar/spider.jar;md5;eed94600331e52c853b7d62f621967c8",
+  "version": "2026-12-09 14:17:58",
+  "update_time": "2026-12-09 14:17:58",
+  "spider": "https://raw.githubusercontent.com/qist/tvbox/master/jar/spider.jar;md5;32b8a984bb4b303504fcf552c76fbbfc",
   "sites": [
     {
       "key": "电影天堂采集",
@@ -59,15 +59,6 @@
       "filterable": 1
     },
     {
-      "key": "U酷资源風",
-      "name": "影视 • 尤酷[直连]",
-      "type": 1,
-      "api": "https://api.ukuapi.com/api.php/provide/vod/?ac=list",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
       "key": "百度",
       "name": "百度",
       "type": 1,
@@ -75,6 +66,15 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
+    },
+    {
+      "key": "率率",
+      "name": "影视 • 率率[直连]",
+      "type": 1,
+      "api": "https://suoniapi.com/api.php/provide/vod/?ac=list",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
     },
     {
       "key": "天涯采集",
@@ -87,10 +87,10 @@
       "playerType": 2
     },
     {
-      "key": "率率",
-      "name": "影视 • 率率[直连]",
+      "key": "U酷资源風",
+      "name": "影视 • 尤酷[直连]",
       "type": 1,
-      "api": "https://suoniapi.com/api.php/provide/vod/?ac=list",
+      "api": "https://api.ukuapi.com/api.php/provide/vod/?ac=list",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -119,6 +119,15 @@
       "name": "影视 • 量子[直连]",
       "type": 1,
       "api": "https://cj.lziapi.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "xkyk_4k_pan",
+      "name": "影视 • 星光4K[直连]",
+      "type": 1,
+      "api": "https://xkykmovie.com/api/maccms",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -852,7 +861,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "https://raw.githubusercontent.com/qist/tvbox/master/{'site': ['https:/www.whhyn.com', 'https:/www.zxfmj.com']}"
+      "ext": "https://raw.githubusercontent.com/qist/tvbox/master/{'site': ['https:/www.zxfmj.com']}"
     },
     {
       "key": "New6v",
@@ -1115,15 +1124,6 @@
       "type": 3,
       "api": "csp_AppLY",
       "searchable": 0,
-      "quickSearch": 0,
-      "filterable": 1
-    },
-    {
-      "key": "童趣",
-      "name": "童趣 • 儿童",
-      "type": 3,
-      "api": "csp_TongQu",
-      "searchable": 1,
       "quickSearch": 0,
       "filterable": 1
     },
