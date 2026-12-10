@@ -1,7 +1,7 @@
 {
   "name": "我的 TVBox 配置源",
-  "version": "2026-12-09 14:17:58",
-  "update_time": "2026-12-09 14:17:58",
+  "version": "2026-12-10 08:28:06",
+  "update_time": "2026-12-10 08:28:06",
   "spider": "https://raw.githubusercontent.com/qist/tvbox/master/jar/spider.jar;md5;32b8a984bb4b303504fcf552c76fbbfc",
   "sites": [
     {
@@ -50,15 +50,6 @@
       "filterable": 1
     },
     {
-      "key": "非凡",
-      "name": "影视 • 非凡[直连]",
-      "type": 1,
-      "api": "http://ffzy.tv/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
       "key": "百度",
       "name": "百度",
       "type": 1,
@@ -66,15 +57,6 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
-    },
-    {
-      "key": "率率",
-      "name": "影视 • 率率[直连]",
-      "type": 1,
-      "api": "https://suoniapi.com/api.php/provide/vod/?ac=list",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
     },
     {
       "key": "天涯采集",
@@ -85,6 +67,15 @@
       "quickSearch": 1,
       "filterable": 1,
       "playerType": 2
+    },
+    {
+      "key": "率率",
+      "name": "影视 • 率率[直连]",
+      "type": 1,
+      "api": "https://suoniapi.com/api.php/provide/vod/?ac=list",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
     },
     {
       "key": "U酷资源風",
@@ -115,6 +106,15 @@
       "filterable": 1
     },
     {
+      "key": "非凡",
+      "name": "影视 • 非凡[直连]",
+      "type": 1,
+      "api": "http://ffzy.tv/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
       "key": "量子",
       "name": "影视 • 量子[直连]",
       "type": 1,
@@ -136,11 +136,10 @@
       "key": "drpy_js_豆瓣",
       "name": "搜索 • 豆瓣",
       "type": 3,
-      "api": "https://raw.githubusercontent.com/qist/tvbox/master/lib/drpy2.min.js",
+      "api": "https://raw.githubusercontent.com/qist/tvbox/master/js/豆瓣.dual.js",
       "searchable": 1,
       "quickSearch": 0,
-      "filterable": 1,
-      "ext": "https://raw.githubusercontent.com/qist/tvbox/master/js/drpy.js"
+      "filterable": 1
     },
     {
       "key": "配置中心",
@@ -173,11 +172,10 @@
       "key": "新闪雷",
       "name": "新闪雷 • MP4",
       "type": 3,
-      "api": "https://raw.githubusercontent.com/qist/tvbox/master/lib/drpy2.min.js",
+      "api": "https://raw.githubusercontent.com/qist/tvbox/master/js/新闪雷.dual.js",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://raw.githubusercontent.com/qist/tvbox/master/js/新闪雷.js"
+      "filterable": 1
     },
     {
       "key": "fyyy",
@@ -1185,11 +1183,10 @@
       "key": "drpy_js_360影视",
       "name": "官源 • 360",
       "type": 3,
-      "api": "https://raw.githubusercontent.com/qist/tvbox/master/lib/drpy2.min.js",
+      "api": "https://raw.githubusercontent.com/qist/tvbox/master/js/360影视.dual.js",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://raw.githubusercontent.com/qist/tvbox/master/js/360影视.js"
+      "filterable": 1
     },
     {
       "key": "drpy_js_百忙无果",
@@ -1391,14 +1388,23 @@
       "filterable": 0
     },
     {
-      "key": "闪雷",
-      "name": "闪雷 • MP4",
+      "key": "bb",
+      "name": "配置接口完全免费",
       "type": 3,
       "api": "https://raw.githubusercontent.com/qist/tvbox/master/lib/drpy2.min.js",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "https://raw.githubusercontent.com/qist/tvbox/master/js/678.js"
+      "ext": "https://raw.githubusercontent.com/qist/tvbox/master/js/drpy.js"
+    },
+    {
+      "key": "闪雷",
+      "name": "闪雷 • MP4",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/qist/tvbox/master/js/678.dual.js",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
     },
     {
       "key": "豆豆",
@@ -1408,15 +1414,6 @@
       "searchable": 0,
       "quickSearch": 0,
       "filterable": 0
-    },
-    {
-      "key": "update",
-      "name": "🎬️摸鱼┃电影┃预告",
-      "type": 3,
-      "api": "csp_YGPGuard",
-      "searchable": 0,
-      "quickSearch": 0,
-      "filterable": 1
     }
   ],
   "lives": [
@@ -1641,8 +1638,8 @@
     "其他"
   ],
   "stats": {
-    "channels": 566,
-    "streams": 868,
+    "channels": 587,
+    "streams": 906,
     "sites": 150,
     "sources_ok": 10,
     "sources_failed": 0
