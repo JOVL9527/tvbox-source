@@ -1,8 +1,8 @@
 {
   "name": "我的 TVBox 点播配置",
-  "version": "2026-12-12 10:59:18",
-  "update_time": "2026-12-12 10:59:18",
-  "spider": "https://raw.githubusercontent.com/qist/tvbox/master/jar/spider.jar;md5;ace1ab7192d06f9b897e6da908d2aa63",
+  "version": "2026-12-13 09:41:01",
+  "update_time": "2026-12-13 09:41:01",
+  "spider": "https://raw.githubusercontent.com/qist/tvbox/master/jar/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0",
   "sites": [
     {
       "key": "电影天堂采集",
@@ -50,6 +50,25 @@
       "filterable": 1
     },
     {
+      "key": "天涯采集",
+      "name": "影视 • 天涯",
+      "type": 1,
+      "api": "http://tyyszy.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "playerType": 2
+    },
+    {
+      "key": "wujin",
+      "name": "影视 • 无尽",
+      "type": 1,
+      "api": "https://api.wujinapi.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
       "key": "率率",
       "name": "影视 • 率率[直连]",
       "type": 1,
@@ -68,20 +87,10 @@
       "filterable": 0
     },
     {
-      "key": "天涯采集",
-      "name": "影视 • 天涯",
+      "key": "modu",
+      "name": "影视 • 魔都",
       "type": 1,
-      "api": "http://tyyszy.com/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "playerType": 2
-    },
-    {
-      "key": "wujin",
-      "name": "影视 • 无尽",
-      "type": 1,
-      "api": "https://api.wujinapi.com/api.php/provide/vod/",
+      "api": "https://caiji.moduapi.cc/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -115,24 +124,6 @@
       "filterable": 1
     },
     {
-      "key": "modu",
-      "name": "影视 • 魔都",
-      "type": 1,
-      "api": "https://caiji.moduapi.cc/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "zy360",
-      "name": "影视 • 360",
-      "type": 1,
-      "api": "https://360zy.com/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
       "key": "量子",
       "name": "影视 • 量子[直连]",
       "type": 1,
@@ -155,6 +146,15 @@
       "name": "影视 • 星光4K[直连]",
       "type": 1,
       "api": "https://xkykmovie.com/api/maccms",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "zy360",
+      "name": "影视 • 360",
+      "type": 1,
+      "api": "https://360zy.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -773,7 +773,8 @@
       "api": "csp_Gz360",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 1
+      "filterable": 1,
+      "ext": "https://raw.githubusercontent.com/qist/tvbox/master/{'site': ['https:/sdapi.wjwyms.com', 'https:/apinew.uozvr.com', 'https:/api.w32z7vtd.com', 'https:/apinew.qksov.com', 'https:/apinew.qwepe.com', 'https:/gzapi.45366fut.com', 'https:/gzapi.n55zw7th.com', 'https:/gzapi.tt9butrf.com', 'https:/gzapi.unggfd5u.com']}"
     },
     {
       "key": "厂长影视",
