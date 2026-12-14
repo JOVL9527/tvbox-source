@@ -1,8 +1,8 @@
 {
   "name": "我的 TVBox 配置源",
-  "version": "2026-12-13 09:41:01",
-  "update_time": "2026-12-13 09:41:01",
-  "spider": "https://raw.githubusercontent.com/qist/tvbox/master/jar/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0",
+  "version": "2026-12-14 09:28:49",
+  "update_time": "2026-12-14 09:28:49",
+  "spider": "https://raw.githubusercontent.com/qist/tvbox/master/jar/spider.jar;md5;2656d2c42dbc2c3a6e0fa432b688375c",
   "sites": [
     {
       "key": "电影天堂采集",
@@ -50,6 +50,15 @@
       "filterable": 1
     },
     {
+      "key": "率率",
+      "name": "影视 • 率率[直连]",
+      "type": 1,
+      "api": "https://suoniapi.com/api.php/provide/vod/?ac=list",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
       "key": "天涯采集",
       "name": "影视 • 天涯",
       "type": 1,
@@ -60,19 +69,19 @@
       "playerType": 2
     },
     {
-      "key": "wujin",
-      "name": "影视 • 无尽",
+      "key": "U酷资源風",
+      "name": "影视 • 尤酷[直连]",
       "type": 1,
-      "api": "https://api.wujinapi.com/api.php/provide/vod/",
+      "api": "https://api.ukuapi.com/api.php/provide/vod/?ac=list",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
     },
     {
-      "key": "率率",
-      "name": "影视 • 率率[直连]",
+      "key": "wujin",
+      "name": "影视 • 无尽",
       "type": 1,
-      "api": "https://suoniapi.com/api.php/provide/vod/?ac=list",
+      "api": "https://api.wujinapi.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -87,24 +96,6 @@
       "filterable": 0
     },
     {
-      "key": "modu",
-      "name": "影视 • 魔都",
-      "type": 1,
-      "api": "https://caiji.moduapi.cc/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "U酷资源風",
-      "name": "影视 • 尤酷[直连]",
-      "type": 1,
-      "api": "https://api.ukuapi.com/api.php/provide/vod/?ac=list",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
       "key": "建安采集",
       "name": "影视 • 建安",
       "type": 1,
@@ -115,10 +106,37 @@
       "playerType": 2
     },
     {
+      "key": "modu",
+      "name": "影视 • 魔都",
+      "type": 1,
+      "api": "https://caiji.moduapi.cc/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
       "key": "暴風",
       "name": "影视 • 暴風[直连]",
       "type": 1,
       "api": "https://bfzyapi.com/api.php/provide/vod/?ac=list",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "非凡",
+      "name": "影视 • 非凡[直连]",
+      "type": 1,
+      "api": "http://ffzy.tv/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "zy360",
+      "name": "影视 • 360",
+      "type": 1,
+      "api": "https://360zy.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -146,15 +164,6 @@
       "name": "影视 • 星光4K[直连]",
       "type": 1,
       "api": "https://xkykmovie.com/api/maccms",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "zy360",
-      "name": "影视 • 360",
-      "type": 1,
-      "api": "https://360zy.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -370,7 +379,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "https://raw.githubusercontent.com/qist/tvbox/master/{'host': 'http:/app2.dsx.ac/ndsx.php', 'version': '4.0.6', 'version_number': '4006', 'pk_id': 'com.qdsj.zxt.hzjc', 'build_time': '1790053427039', 'sign_md5': '56a4bb80bd67422e9c5b48f003d445c8', 'apk_length': '59954699', 'platform': '', 'platform_version': 'TP1A.220624.014', 'user_agent': 'Dart/3.11 (dart:io)'}"
+      "ext": "https://raw.githubusercontent.com/qist/tvbox/master/{'host': 'http:/appp.dsx.ac/ndsx.php', 'version': '4.0.6', 'version_number': '4006', 'pk_id': 'com.qdsj.zxt.hzjc', 'build_time': '1790053427039', 'sign_md5': '56a4bb80bd67422e9c5b48f003d445c8', 'apk_length': '59954699', 'platform': '', 'platform_version': 'TP1A.220624.014', 'user_agent': 'Dart/3.11 (dart:io)'}"
     },
     {
       "key": "剧圈99",
@@ -1390,17 +1399,6 @@
       "filterable": 0,
       "ext": "http://我不是.摸鱼儿.top/json/ex.json",
       "jar": "http://我不是.摸鱼儿.top/by/jar/moyuer.php;md5;b752cad81649bf070c934c423c3a1b86"
-    },
-    {
-      "key": "QuarkLaBiV2",
-      "name": "🖍︎蜡笔资源┃4K弹幕",
-      "type": 3,
-      "api": "csp_PanWebShare",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0,
-      "ext": "http://我不是.摸鱼儿.top/json/lb.json",
-      "jar": "http://我不是.摸鱼儿.top/by/jar/moyuer.php;md5;b752cad81649bf070c934c423c3a1b86"
     }
   ],
   "lives": [
@@ -1537,8 +1535,8 @@
     "其他"
   ],
   "stats": {
-    "channels": 564,
-    "streams": 892,
+    "channels": 578,
+    "streams": 900,
     "sites": 150,
     "sources_ok": 10,
     "sources_failed": 0
