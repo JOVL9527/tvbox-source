@@ -1,58 +1,58 @@
-[2026-12-19 00:56:48] [INFO] ===== TVBox 聚合工具 v1.0.0 启动 =====
-[2026-12-19 00:56:48] [INFO] ipv_type=ipv4  urls_limit=5  workers=48  min_resolution=0
-[2026-12-19 00:56:48] [INFO] 黑名单加载完成：域名 15 条 / 关键字 12 条
-[2026-12-19 00:56:48] [INFO] 频道菜单加载完成：13 个分类 -> ['CCTV', '卫视', '地方台', '港澳台', '体育', '影视', '少儿', '纪录', '音乐', '财经', '教育', '国际', '其他']
-[2026-12-19 00:56:48] [INFO] 订阅源合计 10 个（已按地址去重）
-[2026-12-19 00:56:48] [INFO] [1/10]  1634 条 <- https://raw.githubusercontent.com/Guovin/TV/gd/output/result.txt
-[2026-12-19 00:56:48] [INFO] [2/10]   541 条 <- https://raw.githubusercontent.com/bestK/iptv/main/iptv.txt
-[2026-12-19 00:56:48] [INFO] [3/10]    96 条 <- https://raw.githubusercontent.com/YueChan/Live/main/IPTV.m3u
-[2026-12-19 00:56:49] [INFO] [4/10]   123 条 <- https://raw.githubusercontent.com/YanG-1989/m3u/main/Gather.m3u
-[2026-12-19 00:56:49] [INFO] [5/10]  1226 条 <- https://raw.githubusercontent.com/suxuang/myIPTV/main/ipv4.m3u
-[2026-12-19 00:56:49] [INFO] [6/10]   440 条 <- https://raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.txt
-[2026-12-19 00:56:49] [INFO] [7/10]   526 条 <- https://raw.githubusercontent.com/iptv-org/iptv/master/streams/cn.m3u
-[2026-12-19 00:56:49] [INFO] [8/10]   163 条 <- https://m3u.ibert.me/txt/o_cn.txt
-[2026-12-19 00:56:49] [INFO] [9/10]    82 条 <- https://m3u.ibert.me/txt/fmml_ipv6.txt
-[2026-12-19 00:56:49] [INFO] [10/10]    15 条 <- https://peterhchina.github.io/iptv/CCTV-V4.m3u
-[2026-12-19 00:56:49] [INFO] 模板 demo.txt：声明 53 个频道，其中 0 条自带地址
-[2026-12-19 00:56:49] [INFO] 本地源 local.txt 载入 3 条
-[2026-12-19 00:56:49] [INFO] 原始条目合计 4849 条
-[2026-12-19 00:56:49] [INFO] 过滤后 3420 条（丢弃：{'黑名单': 15, '重复URL': 1282, '协议不符': 132}）
-[2026-12-19 00:56:49] [WARN] 候选数超上限，按来源轮流取样后截断至 3000 条
-[2026-12-19 00:56:49] [INFO] 开始测速校验，48 线程，单源超时 4s ...
-[2026-12-19 00:56:53] [INFO]   进度 200/3000，有效 87
-[2026-12-19 00:56:59] [INFO]   进度 400/3000，有效 174
-[2026-12-19 00:57:06] [INFO]   进度 600/3000，有效 256
-[2026-12-19 00:57:12] [INFO]   进度 800/3000，有效 297
-[2026-12-19 00:57:18] [INFO]   进度 1000/3000，有效 363
-[2026-12-19 00:57:23] [INFO]   进度 1200/3000，有效 443
-[2026-12-19 00:57:30] [INFO]   进度 1400/3000，有效 538
-[2026-12-19 00:57:37] [INFO]   进度 1600/3000，有效 606
-[2026-12-19 00:57:46] [INFO]   进度 1800/3000，有效 642
-[2026-12-19 00:58:00] [INFO]   进度 2000/3000，有效 684
-[2026-12-19 00:58:12] [INFO]   进度 2200/3000，有效 777
-[2026-12-19 00:58:19] [INFO]   进度 2400/3000，有效 839
-[2026-12-19 00:58:29] [INFO]   进度 2600/3000，有效 863
-[2026-12-19 00:58:36] [INFO]   进度 2800/3000，有效 911
-[2026-12-19 00:58:47] [INFO]   进度 3000/3000，有效 923
-[2026-12-19 00:58:47] [INFO] 测速完成：有效 923 / 3000 条
-[2026-12-19 00:58:47] [INFO] 模板频道命中 40/53，未命中 13 个（多为本轮未抓到可用地址）
-[2026-12-19 00:58:47] [WARN]   未命中示例：上海新闻综合、深圳都市、佛山公共、凤凰卫视中文台、凤凰卫视资讯台、五星体育、劲爆体育、CHC家庭影院、CHC动作电影、淘剧场、金鹰卡通、优漫卡通
-[2026-12-19 00:58:47] [INFO] 最终产出 586 个频道，共 910 条有效地址
-[2026-12-19 00:58:47] [INFO] 开始聚合点播源（sites / spider / parses / flags）...
-[2026-12-19 00:58:47] [INFO]   [1/6] sites  153 / parses   7 <- jsm.json
-[2026-12-19 00:58:47] [INFO]   [2/6] sites  154 / parses   7 <- dianshi.json
-[2026-12-19 00:58:47] [INFO]   [3/6] sites  106 / parses   0 <- 367.json
-[2026-12-19 00:58:48] [INFO]   [4/6] sites   49 / parses   8 <- XYQ.json
-[2026-12-19 00:58:48] [INFO]   [5/6] sites   86 / parses  10 <- 0821.json
-[2026-12-19 00:58:48] [INFO]   [6/6] sites  298 / parses  10 <- js.json
-[2026-12-19 00:58:48] [INFO]   手工点播源 5 条（优先保留）
-[2026-12-19 00:58:48] [INFO]   校验 16 个 CMS 点播接口（ac=list）...
-[2026-12-19 00:58:49] [INFO]   CMS 接口有效 13 / 16，丢弃 3 个失效接口
-[2026-12-19 00:58:49] [WARN]   点播源超过上限，截断至 150 条
-[2026-12-19 00:58:49] [INFO]   自动选定 spider（2 个来源一致）：https://raw.githubusercontent.com/qist/tvbox/master/jar/spider.jar;md5;443ed322062ff4945c34de48a5b16c35
-[2026-12-19 00:58:49] [INFO] 点播源合计 150 条（type 分布 {1: 18, 3: 131, 0: 1}），parses 18 条，flags 0 条
-[2026-12-19 00:58:49] [INFO] spider = https://raw.githubusercontent.com/qist/tvbox/master/jar/spider.jar;md5;443ed322062ff4945c34de48a5b16c35
-[2026-12-19 00:58:49] [INFO] 已生成 output/result.txt
-[2026-12-19 00:58:49] [INFO] 已生成 output/result.m3u
-[2026-12-19 00:58:49] [INFO] 已生成 output/source.json（直播 586 频道 / 点播 150 站）
-[2026-12-19 00:58:49] [INFO] 已生成 output/sites.json
+[2026-12-19 15:14:52] [INFO] ===== TVBox 聚合工具 v1.0.0 启动 =====
+[2026-12-19 15:14:52] [INFO] ipv_type=ipv4  urls_limit=5  workers=48  min_resolution=0
+[2026-12-19 15:14:52] [INFO] 黑名单加载完成：域名 15 条 / 关键字 12 条
+[2026-12-19 15:14:52] [INFO] 频道菜单加载完成：13 个分类 -> ['CCTV', '卫视', '地方台', '港澳台', '体育', '影视', '少儿', '纪录', '音乐', '财经', '教育', '国际', '其他']
+[2026-12-19 15:14:52] [INFO] 订阅源合计 10 个（已按地址去重）
+[2026-12-19 15:14:52] [INFO] [1/10]  1634 条 <- https://raw.githubusercontent.com/Guovin/TV/gd/output/result.txt
+[2026-12-19 15:14:52] [INFO] [2/10]   541 条 <- https://raw.githubusercontent.com/bestK/iptv/main/iptv.txt
+[2026-12-19 15:14:52] [INFO] [3/10]    96 条 <- https://raw.githubusercontent.com/YueChan/Live/main/IPTV.m3u
+[2026-12-19 15:14:52] [INFO] [4/10]   123 条 <- https://raw.githubusercontent.com/YanG-1989/m3u/main/Gather.m3u
+[2026-12-19 15:14:52] [INFO] [5/10]  1226 条 <- https://raw.githubusercontent.com/suxuang/myIPTV/main/ipv4.m3u
+[2026-12-19 15:14:53] [INFO] [6/10]   414 条 <- https://raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.txt
+[2026-12-19 15:14:53] [INFO] [7/10]   526 条 <- https://raw.githubusercontent.com/iptv-org/iptv/master/streams/cn.m3u
+[2026-12-19 15:14:53] [INFO] [8/10]   163 条 <- https://m3u.ibert.me/txt/o_cn.txt
+[2026-12-19 15:14:53] [INFO] [9/10]    82 条 <- https://m3u.ibert.me/txt/fmml_ipv6.txt
+[2026-12-19 15:14:53] [INFO] [10/10]    12 条 <- https://peterhchina.github.io/iptv/CCTV-V4.m3u
+[2026-12-19 15:14:53] [INFO] 模板 demo.txt：声明 53 个频道，其中 0 条自带地址
+[2026-12-19 15:14:53] [INFO] 本地源 local.txt 载入 3 条
+[2026-12-19 15:14:53] [INFO] 原始条目合计 4820 条
+[2026-12-19 15:14:53] [INFO] 过滤后 3417 条（丢弃：{'黑名单': 15, '重复URL': 1257, '协议不符': 131}）
+[2026-12-19 15:14:53] [WARN] 候选数超上限，按来源轮流取样后截断至 3000 条
+[2026-12-19 15:14:53] [INFO] 开始测速校验，48 线程，单源超时 4s ...
+[2026-12-19 15:14:57] [INFO]   进度 200/3000，有效 85
+[2026-12-19 15:15:05] [INFO]   进度 400/3000，有效 159
+[2026-12-19 15:15:12] [INFO]   进度 600/3000，有效 242
+[2026-12-19 15:15:18] [INFO]   进度 800/3000，有效 288
+[2026-12-19 15:15:26] [INFO]   进度 1000/3000，有效 354
+[2026-12-19 15:15:32] [INFO]   进度 1200/3000，有效 432
+[2026-12-19 15:15:39] [INFO]   进度 1400/3000，有效 524
+[2026-12-19 15:15:47] [INFO]   进度 1600/3000，有效 590
+[2026-12-19 15:15:56] [INFO]   进度 1800/3000，有效 626
+[2026-12-19 15:16:09] [INFO]   进度 2000/3000，有效 680
+[2026-12-19 15:16:21] [INFO]   进度 2200/3000，有效 776
+[2026-12-19 15:16:28] [INFO]   进度 2400/3000，有效 836
+[2026-12-19 15:16:39] [INFO]   进度 2600/3000，有效 859
+[2026-12-19 15:16:47] [INFO]   进度 2800/3000，有效 904
+[2026-12-19 15:16:58] [INFO]   进度 3000/3000，有效 917
+[2026-12-19 15:16:58] [INFO] 测速完成：有效 917 / 3000 条
+[2026-12-19 15:16:58] [INFO] 模板频道命中 40/53，未命中 13 个（多为本轮未抓到可用地址）
+[2026-12-19 15:16:58] [WARN]   未命中示例：上海新闻综合、深圳都市、佛山公共、凤凰卫视中文台、凤凰卫视资讯台、广东体育、劲爆体育、CHC家庭影院、CHC动作电影、淘剧场、金鹰卡通、优漫卡通
+[2026-12-19 15:16:58] [INFO] 最终产出 583 个频道，共 902 条有效地址
+[2026-12-19 15:16:58] [INFO] 开始聚合点播源（sites / spider / parses / flags）...
+[2026-12-19 15:16:58] [INFO]   [1/6] sites  153 / parses   7 <- jsm.json
+[2026-12-19 15:16:58] [INFO]   [2/6] sites  154 / parses   7 <- dianshi.json
+[2026-12-19 15:16:58] [INFO]   [3/6] sites  106 / parses   0 <- 367.json
+[2026-12-19 15:16:58] [INFO]   [4/6] sites   49 / parses   8 <- XYQ.json
+[2026-12-19 15:16:58] [INFO]   [5/6] sites   86 / parses  10 <- 0821.json
+[2026-12-19 15:16:58] [INFO]   [6/6] sites  298 / parses  10 <- js.json
+[2026-12-19 15:16:58] [INFO]   手工点播源 5 条（优先保留）
+[2026-12-19 15:16:58] [INFO]   校验 16 个 CMS 点播接口（ac=list）...
+[2026-12-19 15:17:00] [INFO]   CMS 接口有效 13 / 16，丢弃 3 个失效接口
+[2026-12-19 15:17:00] [WARN]   点播源超过上限，截断至 150 条
+[2026-12-19 15:17:00] [INFO]   自动选定 spider（2 个来源一致）：https://raw.githubusercontent.com/qist/tvbox/master/jar/spider.jar;md5;35d80c1b3f91166cb3f05209218755db
+[2026-12-19 15:17:00] [INFO] 点播源合计 150 条（type 分布 {1: 18, 3: 131, 0: 1}），parses 18 条，flags 0 条
+[2026-12-19 15:17:00] [INFO] spider = https://raw.githubusercontent.com/qist/tvbox/master/jar/spider.jar;md5;35d80c1b3f91166cb3f05209218755db
+[2026-12-19 15:17:00] [INFO] 已生成 output/result.txt
+[2026-12-19 15:17:00] [INFO] 已生成 output/result.m3u
+[2026-12-19 15:17:00] [INFO] 已生成 output/source.json（直播 583 频道 / 点播 150 站）
+[2026-12-19 15:17:00] [INFO] 已生成 output/sites.json
