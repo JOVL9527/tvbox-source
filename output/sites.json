@@ -1,8 +1,8 @@
 {
   "name": "我的 TVBox 点播配置",
-  "version": "2026-12-22 10:58:06",
-  "update_time": "2026-12-22 10:58:06",
-  "spider": "https://raw.githubusercontent.com/qist/tvbox/master/jar/spider.jar;md5;203eca880ed0453827e4bd1c3d0e8635",
+  "version": "2026-12-23 01:20:22",
+  "update_time": "2026-12-23 01:20:22",
+  "spider": "https://raw.githubusercontent.com/qist/tvbox/master/jar/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c",
   "sites": [
     {
       "key": "电影天堂采集",
@@ -50,15 +50,6 @@
       "filterable": 1
     },
     {
-      "key": "索尼",
-      "name": "索尼┃采集",
-      "type": 1,
-      "api": "https://suoniapi.com/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
       "key": "非凡",
       "name": "影视 • 非凡[直连]",
       "type": 1,
@@ -66,6 +57,15 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
+    },
+    {
+      "key": "百度",
+      "name": "百度",
+      "type": 1,
+      "api": "https://api.apibdzy.com/api.php/provide/vod?ac=list",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
     },
     {
       "key": "天涯采集",
@@ -78,33 +78,6 @@
       "playerType": 2
     },
     {
-      "key": "百度",
-      "name": "百度",
-      "type": 1,
-      "api": "https://api.apibdzy.com/api.php/provide/vod?ac=list",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
-      "key": "率率",
-      "name": "影视 • 率率[直连]",
-      "type": 1,
-      "api": "https://suonizy.com/api.php/provide/vod/?ac=list",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "modu",
-      "name": "影视 • 魔都",
-      "type": 1,
-      "api": "https://caiji.moduapi.cc/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
       "key": "极速资源",
       "name": "影视 • 极速[直连]",
       "type": 1,
@@ -114,10 +87,10 @@
       "filterable": 1
     },
     {
-      "key": "wujin",
-      "name": "影视 • 无尽",
+      "key": "率率",
+      "name": "影视 • 率率[直连]",
       "type": 1,
-      "api": "https://api.wujinapi.com/api.php/provide/vod/",
+      "api": "https://suonizy.com/api.php/provide/vod/?ac=list",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -132,20 +105,38 @@
       "filterable": 1
     },
     {
-      "key": "建安采集",
-      "name": "影视 • 建安",
+      "key": "wujin",
+      "name": "影视 • 无尽",
       "type": 1,
-      "api": "http://154.219.117.232:9981/jacloudapi.php/provide/vod",
+      "api": "https://api.wujinapi.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 1,
-      "playerType": 2
+      "filterable": 1
+    },
+    {
+      "key": "量子",
+      "name": "影视 • 量子[直连]",
+      "type": 1,
+      "api": "https://lzzyapi.com/api.php/provide/vod/?ac=list",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
     },
     {
       "key": "电影天堂",
       "name": "影视 • 电影天堂",
       "type": 1,
       "api": "https://api.dyttcj.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "playerType": 2
+    },
+    {
+      "key": "建安采集",
+      "name": "影视 • 建安",
+      "type": 1,
+      "api": "http://154.219.117.232:9981/jacloudapi.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
@@ -161,28 +152,28 @@
       "filterable": 1
     },
     {
-      "key": "zy360",
-      "name": "影视 • 360",
+      "key": "索尼",
+      "name": "索尼┃采集",
       "type": 1,
-      "api": "https://360zy.com/api.php/provide/vod/",
+      "api": "https://suoniapi.com/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
     },
     {
-      "key": "量子",
-      "name": "影视 • 量子[直连]",
+      "key": "modu",
+      "name": "影视 • 魔都",
       "type": 1,
-      "api": "https://lzzyapi.com/api.php/provide/vod/?ac=list",
+      "api": "https://caiji.moduapi.cc/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
     },
     {
-      "key": "xkyk_4k_pan",
-      "name": "影视 • 星光4K[直连]",
+      "key": "暴風",
+      "name": "影视 • 暴風[直连]",
       "type": 1,
-      "api": "https://xkykmovie.com/api/maccms",
+      "api": "https://apibfzy.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -197,10 +188,19 @@
       "filterable": 1
     },
     {
-      "key": "暴風",
-      "name": "影视 • 暴風[直连]",
+      "key": "zy360",
+      "name": "影视 • 360",
       "type": 1,
-      "api": "https://apibfzy.com/api.php/provide/vod/",
+      "api": "https://360zy.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "xkyk_4k_pan",
+      "name": "影视 • 星光4K[直连]",
+      "type": 1,
+      "api": "https://xkykmovie.com/api/maccms",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -379,20 +379,19 @@
       "ext": "https://raw.githubusercontent.com/qist/tvbox/master/{'url': 'http:/v.rbotv.cn'}"
     },
     {
-      "key": "快映fox",
-      "name": "快映 • APP",
-      "type": 3,
-      "api": "csp_AppFox",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0,
-      "ext": "https://raw.githubusercontent.com/qist/tvbox/master/json/ky4kbgq7b273.json"
-    },
-    {
       "key": "一起影视",
       "name": "一起 • APP",
       "type": 3,
       "api": "csp_AppYQK",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "天鹅",
+      "name": "天鹅 • APP",
+      "type": 3,
+      "api": "csp_AppTe",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
@@ -407,26 +406,6 @@
       "filterable": 1
     },
     {
-      "key": "布布",
-      "name": "布布 • APP",
-      "type": 3,
-      "api": "csp_YunDuo",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://raw.githubusercontent.com/qist/tvbox/master/{'host': 'https:/323433ssdfd.top', 'finger': 'WF-2c064bc5b3400788f31b848849bc3a60f835423ba2dfe69d7ea93974c216e4f2', 'aid': 'com.web.player', 'sk': 'WEB-50a8e9c84a1dc05669a692ded99a2dac46527229e607a7be15db88dbc59059d1', 'client': '8f3d2a1c7b6e5d4c9a0b1f2e3d4c5b6a', 'sign': 'ddtvf65f3a83d6d9ad6f'}"
-    },
-    {
-      "key": "马猴影视",
-      "name": "马猴 • APP",
-      "type": 3,
-      "api": "csp_App3Q",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://raw.githubusercontent.com/qist/tvbox/master/{'host': 'https:/skykb.com', 'finger': 'SF-A962FEC75DA28D7514F2A16580334272A78AC0A8429F10C94F47C1BAFC876E3F', 'updateId': '43c1ef69-3748-aaeb-317f-c621c77653ee', 'deviceBrand': 'vivo', 'deviceModel': 'V2309A', 'pkg': 'com.damahou.tv', 'sk': 'SK-woniu-thanks', 'ver': '1'}"
-    },
-    {
       "key": "韩圈",
       "name": "韩圈 • APP",
       "type": 3,
@@ -434,6 +413,16 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
+    },
+    {
+      "key": "多多",
+      "name": "多多 • APP",
+      "type": 3,
+      "api": "csp_YunDuo",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://raw.githubusercontent.com/qist/tvbox/master/{'host': 'https:/dduotv.com', 'id': 'WF-2c064bc5b3400788f31b848849bc3a60f835423ba2dfe69d7ea93974c216e4f2', 'dev': 'com.web.player', 'sk': 'WEB-50a8e9c84a1dc05669a692ded99a2dac46527229e607a7be15db88dbc59059d1', 'x_client': '8f3d2a1c7b6e5d4c9a0b1f2e3d4c5b6a', 'web-sign': 'ddtvf65f3a83d8d9ad6f'}"
     },
     {
       "key": "师兄",
@@ -573,16 +562,6 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": "https://raw.githubusercontent.com/qist/tvbox/master/{'site': ['https:/123.666291.xyz', 'https:/666.666291.xyz', 'https:/www.muou.site', 'https:/www.muou.asia']}"
-    },
-    {
-      "key": "蜡笔",
-      "name": "蜡笔 • 4K",
-      "type": 3,
-      "api": "csp_PanWebShare",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://raw.githubusercontent.com/qist/tvbox/master/{'site': ['https:/www.fmcf.fun', 'https:/www.mmpanpan.site', 'http:/tvpanpan.site', 'http:/www.tvpanpan.site']}"
     },
     {
       "key": "闪电",
@@ -1098,6 +1077,15 @@
       "filterable": 0
     },
     {
+      "key": "鬼鬼",
+      "name": "鬼鬼 • 搜索",
+      "type": 3,
+      "api": "csp_GuiGui",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 0
+    },
+    {
       "key": "88看球",
       "name": "88 • 看球",
       "type": 3,
@@ -1394,6 +1382,15 @@
       "searchable": 0,
       "quickSearch": 0,
       "filterable": 0
+    },
+    {
+      "key": "update",
+      "name": "🎬️摸鱼┃电影┃预告",
+      "type": 3,
+      "api": "csp_YGPGuard",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 1
     }
   ],
   "parses": [
