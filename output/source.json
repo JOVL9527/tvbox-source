@@ -1,8 +1,8 @@
 {
   "name": "我的 TVBox 配置源",
-  "version": "2026-12-23 09:52:51",
-  "update_time": "2026-12-23 09:52:51",
-  "spider": "https://raw.githubusercontent.com/qist/tvbox/master/jar/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c",
+  "version": "2026-12-24 00:57:51",
+  "update_time": "2026-12-24 00:57:51",
+  "spider": "https://raw.githubusercontent.com/qist/tvbox/master/jar/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2",
   "sites": [
     {
       "key": "电影天堂采集",
@@ -50,10 +50,10 @@
       "filterable": 1
     },
     {
-      "key": "非凡",
-      "name": "影视 • 非凡[直连]",
+      "key": "U酷资源風",
+      "name": "影视 • 尤酷[直连]",
       "type": 1,
-      "api": "http://ffzy.tv/api.php/provide/vod/",
+      "api": "https://api.ukuapi88.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -77,10 +77,10 @@
       "filterable": 1
     },
     {
-      "key": "U酷资源風",
-      "name": "影视 • 尤酷[直连]",
+      "key": "暴風",
+      "name": "暴風┃采集",
       "type": 1,
-      "api": "https://api.ukuapi88.com/api.php/provide/vod/",
+      "api": "https://bfzyapi.com/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -114,6 +114,24 @@
       "filterable": 1
     },
     {
+      "key": "xkyk_4k_pan",
+      "name": "影视 • 星光4K[直连]",
+      "type": 1,
+      "api": "https://xkykmovie.com/api/maccms",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "率率",
+      "name": "影视 • 率率[直连]",
+      "type": 1,
+      "api": "https://suonizy.com/api.php/provide/vod/?ac=list",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
       "key": "量子",
       "name": "影视 • 量子[直连]",
       "type": 1,
@@ -123,20 +141,10 @@
       "filterable": 1
     },
     {
-      "key": "电影天堂",
-      "name": "影视 • 电影天堂",
+      "key": "暴風",
+      "name": "影视 • 暴風[直连]",
       "type": 1,
-      "api": "https://api.dyttcj.com/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "playerType": 2
-    },
-    {
-      "key": "率率",
-      "name": "影视 • 率率[直连]",
-      "type": 1,
-      "api": "https://suonizy.com/api.php/provide/vod/?ac=list",
+      "api": "https://apibfzy.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -152,19 +160,29 @@
       "playerType": 2
     },
     {
-      "key": "暴風",
-      "name": "影视 • 暴風[直连]",
+      "key": "电影天堂",
+      "name": "影视 • 电影天堂",
       "type": 1,
-      "api": "https://apibfzy.com/api.php/provide/vod/",
+      "api": "https://api.dyttcj.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "playerType": 2
+    },
+    {
+      "key": "modu",
+      "name": "影视 • 魔都",
+      "type": 1,
+      "api": "https://caiji.moduapi.cc/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
     },
     {
-      "key": "暴風",
-      "name": "暴風┃采集",
+      "key": "非凡",
+      "name": "影视 • 非凡[直连]",
       "type": 1,
-      "api": "https://bfzyapi.com/api.php/provide/vod",
+      "api": "http://ffzy.tv/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -179,28 +197,10 @@
       "filterable": 1
     },
     {
-      "key": "modu",
-      "name": "影视 • 魔都",
-      "type": 1,
-      "api": "https://caiji.moduapi.cc/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
       "key": "juliang",
       "name": "影视 • 巨量",
       "type": 1,
       "api": "https://api.juliang.live/api/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "xkyk_4k_pan",
-      "name": "影视 • 星光4K[直连]",
-      "type": 1,
-      "api": "https://xkykmovie.com/api/maccms",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -502,7 +502,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "https://raw.githubusercontent.com/qist/tvbox/master/{'url': 'http:/103.217.190.91:5566', 'dataKey': 'hagYExMdMkeWfemK', 'dataIv': 'hagYExMdMkeWfemK', 'init': 'initV122', 'ua': 'okhttp/3.10.0'}"
+      "ext": "https://raw.githubusercontent.com/qist/tvbox/master/{'site': 'https:/xinlanyinghb.oss-cn-wuhan-lr.aliyuncs.com/lysjzx.txt', 'dataKey': 'URTv126FWgep6QQy', 'dataIv': 'URTv126FWgep6QQy', 'init': 'initV122', 'ua': 'okhttp/3.10.0'}"
     },
     {
       "key": "茉莉Get",
@@ -1528,7 +1528,7 @@
   ],
   "stats": {
     "channels": 573,
-    "streams": 900,
+    "streams": 892,
     "sites": 150,
     "sources_ok": 10,
     "sources_failed": 0
