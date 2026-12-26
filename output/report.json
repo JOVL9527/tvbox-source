@@ -1,21 +1,21 @@
 {
-  "run_at": "2026-12-26 00:58:10",
-  "elapsed_sec": 130.1,
+  "run_at": "2026-12-26 09:56:16",
+  "elapsed_sec": 129.7,
   "live": {
-    "raw": 4835,
+    "raw": 4812,
     "after_filter": 3000,
-    "verified": 891,
-    "channels": 563,
-    "streams_out": 879,
+    "verified": 906,
+    "channels": 568,
+    "streams_out": 887,
     "sources_ok": 10,
     "sources_failed": [],
     "category_counts": {
       "CCTV": 25,
       "卫视": 43,
-      "地方台": 79,
+      "地方台": 85,
       "港澳台": 21,
       "体育": 3,
-      "影视": 49,
+      "影视": 48,
       "少儿": 2,
       "纪录": 6,
       "音乐": 1,
@@ -24,7 +24,7 @@
       "国际": 6,
       "其他": 318
     },
-    "hit_rate": "891/3000"
+    "hit_rate": "906/3000"
   },
   "vod": {
     "sites_out": 150,
