@@ -1,8 +1,8 @@
 {
   "name": "我的 TVBox 点播配置",
-  "version": "2026-12-29 12:05:35",
-  "update_time": "2026-12-29 12:05:35",
-  "spider": "https://raw.githubusercontent.com/qist/tvbox/master/jar/spider.jar;md5;ac635ea1564b1ca2d5ab6b65b0c4c3b9",
+  "version": "2026-12-30 01:39:08",
+  "update_time": "2026-12-30 01:39:08",
+  "spider": "https://raw.githubusercontent.com/qist/tvbox/master/jar/spider.jar;md5;551f688cb0134219eb6bb5a56ee18d5c",
   "sites": [
     {
       "key": "电影天堂采集",
@@ -50,37 +50,10 @@
       "filterable": 1
     },
     {
-      "key": "索尼",
-      "name": "索尼┃采集",
-      "type": 1,
-      "api": "https://suoniapi.com/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
       "key": "非凡",
       "name": "影视 • 非凡[直连]",
       "type": 1,
       "api": "http://ffzy.tv/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "xkyk_4k_pan",
-      "name": "影视 • 星光4K[直连]",
-      "type": 1,
-      "api": "https://xkykmovie.com/api/maccms",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "极速资源",
-      "name": "影视 • 极速[直连]",
-      "type": 1,
-      "api": "https://jszyapi.com/api.php/provide/vod/?ac=list",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -105,6 +78,15 @@
       "filterable": 1
     },
     {
+      "key": "索尼",
+      "name": "索尼┃采集",
+      "type": 1,
+      "api": "https://suoniapi.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
       "key": "U酷资源風",
       "name": "影视 • 尤酷[直连]",
       "type": 1,
@@ -123,13 +105,23 @@
       "filterable": 0
     },
     {
-      "key": "暴風",
-      "name": "暴風┃采集",
+      "key": "极速资源",
+      "name": "影视 • 极速[直连]",
       "type": 1,
-      "api": "https://bfzyapi.com/api.php/provide/vod",
+      "api": "https://jszyapi.com/api.php/provide/vod/?ac=list",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
+    },
+    {
+      "key": "电影天堂",
+      "name": "影视 • 电影天堂",
+      "type": 1,
+      "api": "https://api.dyttcj.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "playerType": 2
     },
     {
       "key": "率率",
@@ -151,29 +143,10 @@
       "playerType": 2
     },
     {
-      "key": "电影天堂",
-      "name": "影视 • 电影天堂",
-      "type": 1,
-      "api": "https://api.dyttcj.com/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "playerType": 2
-    },
-    {
-      "key": "量子",
-      "name": "影视 • 量子[直连]",
-      "type": 1,
-      "api": "https://lzzyapi.com/api.php/provide/vod/?ac=list",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
       "key": "暴風",
-      "name": "影视 • 暴風[直连]",
+      "name": "暴風┃采集",
       "type": 1,
-      "api": "https://apibfzy.com/api.php/provide/vod/",
+      "api": "https://bfzyapi.com/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -188,10 +161,28 @@
       "filterable": 1
     },
     {
-      "key": "juliang",
-      "name": "影视 • 巨量",
+      "key": "暴風",
+      "name": "影视 • 暴風[直连]",
       "type": 1,
-      "api": "https://api.juliang.live/api/provide/vod/",
+      "api": "https://apibfzy.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "量子",
+      "name": "影视 • 量子[直连]",
+      "type": 1,
+      "api": "https://lzzyapi.com/api.php/provide/vod/?ac=list",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "xkyk_4k_pan",
+      "name": "影视 • 星光4K[直连]",
+      "type": 1,
+      "api": "https://xkykmovie.com/api/maccms",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -201,6 +192,15 @@
       "name": "影视 • 360",
       "type": 1,
       "api": "https://360zy.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "juliang",
+      "name": "影视 • 巨量",
+      "type": 1,
+      "api": "https://api.juliang.live/api/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -693,19 +693,20 @@
       "ext": "https://raw.githubusercontent.com/qist/tvbox/master/{'site': ['https:/www.xb6v.com', 'https:/www.hao6v.org']}"
     },
     {
-      "key": "搬运",
-      "name": "搬运 • 4K",
-      "type": 3,
-      "api": "csp_BanYunDao",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
       "key": "港湾",
       "name": "港湾 • 4K",
       "type": 3,
       "api": "csp_DianYingG",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://raw.githubusercontent.com/qist/tvbox/master/{'site': ['https:/www.dyg123.net', 'https:/www.dyg123.cc']}"
+    },
+    {
+      "key": "搬运",
+      "name": "搬运 • 4K",
+      "type": 3,
+      "api": "csp_BanYunDao",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -884,6 +885,15 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": "{'请求头': 'User-Agent$MOBILE_UA', '编码': 'UTF-8', '主页url': 'https://dora.xiaoxinbk.com/', '数组': 'class=\"card-img-bili\"&&</a>', '标题': 'alt=\"&&\"', '图片': 'data-url=\"&&\"', '链接': 'href=\"&&\"', '线路标题': 'mt-0\">&&</h3>', '播放数组': 'class=\"card-body button-list\"&&</div>', '播放列表': '<a&&a>', '播放链接': 'href=\"&&\"', '播放标题': '>&&</', '分类url': 'https://www.dora-video.cn/search/sy/?niandai={year}&cat={class}&tag={cateId}&gaojijiansuo=1&zhuangtai={by}', '分类': '全部$0#动画$20#剧场版$21#MV$22#预告片$23#直播$27#同人$25#民间$26#目录$28#中篇$30', '剧情': '哆啦A梦新番$1#新哆啦A梦 台湾配音$2#哆啦A梦剧场版$3#最新预告片$6#剧场版集合$7#哆啦A梦MV$4#哆啦A梦七小子集合$11#生日特别篇$19#哆啦A梦生日特别篇$12#哆啦美生日特别篇$14#大雄生日特别篇$13#静香生日特别篇$15#胖虎生日特别篇$16#小夫生日特别篇$17#24小时直播$24#哆啦A梦中篇附映$29#哆啦A梦大山版 - 哆啦a梦1979版国语旧版 - 旧版$31#哆啦A梦大山修复&补档区$32#藤子·F·不二雄【其它动画】$33', '排序': '全部$0#完结$2#连载$1#待定$-1'}"
+    },
+    {
+      "key": "微微动漫",
+      "name": "微微 • 动漫",
+      "type": 3,
+      "api": "csp_AnimeVivy",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
     },
     {
       "key": "稀饭动漫",
@@ -1382,15 +1392,6 @@
       "searchable": 0,
       "quickSearch": 0,
       "filterable": 0
-    },
-    {
-      "key": "update",
-      "name": "🎬️摸鱼┃电影┃预告",
-      "type": 3,
-      "api": "csp_YGPGuard",
-      "searchable": 0,
-      "quickSearch": 0,
-      "filterable": 1
     }
   ],
   "parses": [
